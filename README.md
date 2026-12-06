@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0283-move-zeroes) |
+| [0303-range-sum-query-immutable](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0303-range-sum-query-immutable) |
 | [0334-increasing-triplet-subsequence](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0334-increasing-triplet-subsequence) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0399-evaluate-division](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0399-evaluate-division) |
@@ -430,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1004-max-consecutive-ones-iii) |
 | [1140-stone-game-ii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1140-stone-game-ii) |
@@ -665,6 +667,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0208-implement-trie-prefix-tree) |
+| [0303-range-sum-query-immutable](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0303-range-sum-query-immutable) |
 | [0901-online-stock-span](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0933-number-of-recent-calls) |
 | [2336-smallest-number-in-infinite-set](https://github.com/devanshuawasthi-gif/portfolio/tree/master/2336-smallest-number-in-infinite-set) |
