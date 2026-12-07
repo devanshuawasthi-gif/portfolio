@@ -326,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0189-rotate-array) |
+| [0441-arranging-coins](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0441-arranging-coins) |
 | [0486-predict-the-winner](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0836-rectangle-overlap) |
@@ -493,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0209-minimum-size-subarray-sum) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0374-guess-number-higher-or-lower) |
+| [0441-arranging-coins](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0441-arranging-coins) |
 | [0875-koko-eating-bananas](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1004-max-consecutive-ones-iii) |
 | [1268-search-suggestions-system](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1268-search-suggestions-system) |
