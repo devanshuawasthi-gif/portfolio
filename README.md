@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0399-evaluate-division) |
 | [0435-non-overlapping-intervals](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0455-assign-cookies](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0455-assign-cookies) |
 | [0486-predict-the-winner](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0486-predict-the-winner) |
 | [0605-can-place-flowers](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0628-maximum-product-of-three-numbers) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0455-assign-cookies](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0628-maximum-product-of-three-numbers) |
 | [1096-brace-expansion-ii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1096-brace-expansion-ii) |
 | [1268-search-suggestions-system](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1268-search-suggestions-system) |
@@ -532,6 +534,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0443-string-compression) |
+| [0455-assign-cookies](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0455-assign-cookies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/devanshuawasthi-gif/portfolio/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -554,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0334-increasing-triplet-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0455-assign-cookies](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0605-can-place-flowers) |
 | [0649-dota2-senate](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0678-valid-parenthesis-string) |
@@ -863,6 +867,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
