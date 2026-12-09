@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0437-path-sum-iii) |
 | [0547-number-of-provinces](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0547-number-of-provinces) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0841-keys-and-rooms](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -649,6 +650,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0071-simplify-path) |
 | [0394-decode-string](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0394-decode-string) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0739-daily-temperatures) |
@@ -715,6 +717,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0450-delete-node-in-a-bst) |
+| [0589-n-ary-tree-preorder-traversal](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0700-search-in-a-binary-search-tree](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0872-leaf-similar-trees) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/devanshuawasthi-gif/portfolio/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
