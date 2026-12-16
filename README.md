@@ -398,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0443-string-compression) |
 | [0649-dota2-senate](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0649-dota2-senate) |
 | [0678-valid-parenthesis-string](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0678-valid-parenthesis-string) |
+| [0796-rotate-string](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0940-distinct-subsequences-ii) |
@@ -883,6 +884,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0796-rotate-string](https://github.com/devanshuawasthi-gif/portfolio/tree/master/0796-rotate-string) |
 ## Z Algorithm
 |  |
 | ------- |
